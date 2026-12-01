@@ -3,6 +3,19 @@
 
 All notable changes to Easy Calculator are documented in this file.
 
+## [3.0]
+
+### Added
+- Currency converter.
+- Online exchange rate retrieval.
+- Source and target currency selection.
+- Currency swap functionality.
+
+### Improved
+- Scientific Mode button layout.
+- Responsive interface layout.
+- Mathematical operator input validation.
+
 ## [2.0] - 2026-11-19
 
 ### Added

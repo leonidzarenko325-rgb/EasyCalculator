@@ -69,3 +69,5 @@ Download the latest Windows release from GitHub Releases and run EasyCalculator.
 
 MIT License.
 
+[English](README.md) | [Русский](README_RU.md)
+
